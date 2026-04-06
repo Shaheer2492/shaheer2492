@@ -21,14 +21,14 @@ name: Shaheer Khan
 location: San Diego, CA
 education: Data Science @ UC San Diego
 role: Technical Lead & Co-Founder @ The Kaizen Academy
-focus: EdTech · Applied ML · Brain-Computer Interfaces
-currently_building: Fitness & adventure sports app
-fun_fact: I surf, snowboard, and hike — and I'm building tech for that world
+focus: EdTech · Applied ML · Brain-Computer Interfaces  · Entreprenurship
+currently_building: Longevity Health App
+fun_fact: I surf, snowboard, and do gymnastics.
 ```
 
 - 🚀 &nbsp; Co-founding **The Kaizen Academy** — an edtech startup on track to hit **$100K MRR** this year
 - 🧠 &nbsp; Published BCI research on motor imagery classification → [view project](https://shaheer2492.github.io/BCI-Classifier/)
-- 🏄 &nbsp; Currently building an app at the intersection of **fitness × tech × adventure sports**
+- 🏄 &nbsp; Currently building an app at the intersection of **fitness × tech × health**
 - 🎓 &nbsp; Data Science graduate from **UC San Diego**
 
 ---
@@ -93,9 +93,6 @@ fun_fact: I surf, snowboard, and hike — and I'm building tech for that world
 </picture>
 
 </div>
-
-> ⚠️ **Snake setup:** To enable the snake animation, add a GitHub Action to your profile repo.
-> Create `.github/workflows/snake.yml` with [this workflow](https://github.com/Platane/snk#github-action).
 
 ---
 
